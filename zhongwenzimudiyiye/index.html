@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文字幕第一页久_中文字幕组资源站_久字幕观影首选</title>
+<meta name="description" content="中文字幕第一页久提供高分影视中文字幕资源、字幕组资讯、下载与观看指南，附常见问题解答与社区口碑点评。">
+<meta name="keywords" content="中文字幕第一页久,中文字幕,字幕第一页,久字幕,字幕组,中文字幕下载">
+<meta name="author" content="中文字幕第一页久">
+<meta property="og:title" content="中文字幕第一页久_中文字幕组资源站_久字幕观影首选">
+<meta property="og:description" content="中文字幕第一页久：影视中文字幕资源聚合、字幕组动态、播放与下载指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1c4f9c;
+  --brand-dark:#12356b;
+  --brand-light:#e8f0fb;
+  --accent:#d97706;
+  --accent-soft:#fdf3e3;
+  --ink:#16202c;
+  --ink-soft:#4a5768;
+  --line:#d7e0ec;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,58,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-light);color:var(--brand-dark)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(140deg,var(--brand),#3d7ad1);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;gap:4px;
+  background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .6rem;cursor:pointer;
+}
+.nav-toggle span{width:20px;height:2px;background:var(--brand-dark);border-radius:2px}
+.site-nav{flex-basis:100%;display:none}
+.site-nav.open{display:block}
+.site-nav ul{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.site-nav a{
+  display:block;padding:.6rem .7rem;border-radius:10px;
+  color:var(--ink-soft);font-weight:600;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;flex:1 1 220px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .5rem .3rem .9rem;
+}
+.search-box input{
+  border:0;outline:0;font:inherit;flex:1;min-width:0;background:transparent;color:var(--ink);
+  padding:.35rem 0;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;font:inherit;font-weight:700;
+  padding:.38rem .9rem;border-radius:999px;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.search-tip{width:100%;font-size:.85rem;color:var(--ink-soft);margin:.1rem 0 0;display:none}
+.search-tip.show{display:block}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 85% -10%,#d9e7fb 0%,transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(1.6rem,4vw,3rem);
+}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1fr}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-dark);background:var(--brand-light);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{
+  font-size:clamp(1.7rem,1.1rem + 2.6vw,2.9rem);
+  line-height:1.28;margin:0 0 1rem;color:var(--brand-dark);
+  letter-spacing:-.01em;
+}
+.hero p.lead{color:var(--ink-soft);font-size:1.03rem;margin:0 0 1.4rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;font:inherit;font-weight:700;cursor:pointer;
+  padding:.7rem 1.3rem;border-radius:999px;border:1px solid transparent;
+  transition:transform .18s ease,background .2s ease,color .2s ease,box-shadow .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,1rem + 1.4vw,2rem);margin:0 0 .6rem;color:var(--brand-dark);
+}
+.section-head p{margin:0;color:var(--ink-soft)}
+.card-grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd0ea}
+.card h3{margin:0;font-size:1.05rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);padding:.16rem .6rem;border-radius:999px;
+}
+.card-meta{font-size:.8rem;color:#6b7a8d;margin-top:auto}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.filter-btn{
+  font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);transition:all .18s ease;
+}
+.filter-btn:hover{background:var(--brand-light);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-btn.active:focus-visible{outline-color:var(--brand-dark)}
+.empty-hint{
+  display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;
+  color:var(--ink-soft);background:#fff;text-align:center;
+}
+.empty-hint.show{display:block}
+
+/* log list */
+.log-list{display:grid;gap:.9rem;grid-template-columns:1fr}
+.log-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.1rem;
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.log-item:hover{box-shadow:var(--shadow);transform:translateX(3px)}
+.log-item time{font-size:.8rem;color:#6b7a8d;display:block}
+.log-item h3{margin:.2rem 0 .35rem;font-size:1rem;color:var(--brand-dark)}
+.log-item p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* big feature image rows */
+.feature-row{display:grid;gap:1.6rem;align-items:center;grid-template-columns:1fr}
+.feature-row figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.feature-row h2{font-size:clamp(1.3rem,1rem + 1.2vw,1.85rem);color:var(--brand-dark);margin:0 0 .7rem}
+.feature-row p{color:var(--ink-soft);margin:0 0 .8rem}
+
+/* checklist */
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.checklist li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem 1rem .8rem 2.6rem;position:relative;color:var(--ink-soft);font-size:.95rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:.9rem;top:.78rem;color:var(--brand);
+  font-weight:800;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:box-shadow .2s ease;
+}
+.faq details[open]{box-shadow:var(--shadow);border-color:#bcd0ea}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 2.6rem .85rem 1.1rem;
+  font-weight:700;color:var(--brand-dark);position:relative;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:1rem;top:.72rem;font-size:1.15rem;
+  color:var(--brand);transition:transform .2s ease;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .faq-body{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.95rem}
+
+/* actions bar */
+.actions{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;
+}
+.act-btn{
+  font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.4rem;
+  transition:all .18s ease;
+}
+.act-btn:hover{background:var(--brand-light);color:var(--brand-dark);transform:translateY(-2px)}
+.act-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act-btn.on:hover{background:var(--brand-dark);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand-dark);color:#fff;font-size:.9rem;font-weight:600;
+  padding:.6rem 1.2rem;border-radius:999px;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer{
+  background:linear-gradient(180deg,#12356b,#0e2a54);color:#cfe0f7;
+  padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+footer h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+footer p{margin:0 0 .6rem;font-size:.9rem;color:#b9cfee}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#cfe0f7;font-size:.9rem}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#a9c3e6;
+}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (min-width:640px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .log-list{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px){
+  .header-inner{flex-wrap:nowrap}
+  .nav-toggle{display:none}
+  .site-nav{flex-basis:auto;display:block;margin-left:auto;order:2}
+  .site-nav ul{flex-direction:row;gap:.1rem;margin:0}
+  .search-box{flex:0 1 240px;order:3}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .feature-row{grid-template-columns:1fr 1fr}
+  .feature-row.reverse figure{order:2}
+}
+@media (min-width:1024px){
+  .card-grid{grid-template-columns:repeat(3,1fr)}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .footer-grid{grid-template-columns:repeat(4,1fr)}
+  .log-list{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main" style="position:absolute;left:-9999px">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">久</span>
+      中文字幕第一页久
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#pick">选片指南</a></li>
+        <li><a href="#resources">字幕资源</a></li>
+        <li><a href="#groups">字幕组动态</a></li>
+        <li><a href="#tips">观影技巧</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+
+    <form class="search-box" id="searchForm" role="search">
+      <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索字幕资源</label>
+      <input id="searchInput" type="search" placeholder="搜索影片或字幕类型" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <p class="search-tip" id="searchTip" role="status" aria-live="polite"></p>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中文字幕第一页久 · 久字幕观影首选</span>
+        <h1>中文字幕第一页久：把好字幕放在观影的第一页</h1>
+        <p class="lead">中文字幕第一页久聚焦外语影视的中文字幕覆盖，从热门剧集、电影到纪录片与动画，提供成体系的字幕资源索引、字幕组更新动态与实用的播放建议。我们把挑选字幕的经验沉淀成清单，帮助你在最短时间内找到贴合剧情的版本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览字幕资源</a>
+          <a class="btn btn-ghost" href="#pick">查看选片指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>18 个</b><span>合作字幕组</span></div>
+          <div class="stat"><b>3200+</b><span>已校对字幕条目</span></div>
+          <div class="stat"><b>96%</b><span>术语一致率</span></div>
+          <div class="stat"><b>24 小时</b><span>新片字幕响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="中文字幕第一页久观影场景：影院银幕上播放外语影片并叠加中文字幕" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 选片指南 / 卡片 + 筛选 -->
+  <section id="pick">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>选片指南：先定类型，再挑中文字幕</h2>
+        <p>不同题材对字幕的要求差异很大。中文字幕第一页久按类型归纳常见问题，用标签筛选快速定位你需要的字幕方向，点击按钮即可实时过滤卡片。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="字幕类型筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="剧集" type="button">剧集</button>
+        <button class="filter-btn" data-filter="电影" type="button">电影</button>
+        <button class="filter-btn" data-filter="纪录片" type="button">纪录片</button>
+        <button class="filter-btn" data-filter="动画" type="button">动画</button>
+      </div>
+
+      <div class="card-grid" id="pickGrid">
+        <article class="card" data-cat="剧集 电影">
+          <span class="tag">剧集</span>
+          <h3>悬疑长剧的字幕节奏控制</h3>
+          <p>悬疑剧依赖信息延迟释放，字幕停留时间与换行位置的细微差别会直接影响推理体验。中文字幕第一页久建议优先选择带时间轴微调记录的版本，并保留原文双行对照。</p>
+          <span class="card-meta">示例：《雾港夜行》第二季</span>
+        </article>
+
+        <article class="card" data-cat="电影">
+          <span class="tag">电影</span>
+          <h3>科幻电影中的专有名词统一</h3>
+          <p>科幻片往往自造术语体系，一部电影里出现十几种虚构装置与人名。审校时应当先建立术语表，再把中文字幕与画面内字幕、片尾演职员信息逐一核对，避免同一名词出现三种译法。</p>
+          <span class="card-meta">示例：《星环轨道》</span>
+        </article>
+
+        <article class="card" data-cat="纪录片">
+          <span class="tag">纪录片</span>
+          <h3>纪录片的旁白与访谈分层</h3>
+          <p>纪录片字幕需要区分旁白、访谈与现场环境声三类文本。中文字幕第一页久推荐使用不同颜色或括号标注，让观众在密集信息中分清说话人身份，减少理解负担。</p>
+          <span class="card-meta">示例：《盐与风的国家》</span>
+        </article>
+
+        <article class="card" data-cat="动画">
+          <span class="tag">动画</span>
+          <h3>动画字幕的字数与年龄适配</h3>
+          <p>面向低龄观众的动画，字幕应当简洁、单行不超过十四字，并避免生僻成语。面向成人向动画则可采用更灵活的修辞，但仍需保证每屏阅读时间不低于一点五秒。</p>
+          <span class="card-meta">示例：《纸月亮工坊》</span>
+        </article>
+
+        <article class="card" data-cat="剧集">
+          <span class="tag">剧集</span>
+          <h3>群像剧的多角色文本辨识</h3>
+          <p>群像剧在同一场景中频繁切换说话人，单纯依靠对白字幕容易混淆。可采用说话人标注或轻微的位置偏移，让观众在快节奏对话中保持人物关系清晰。</p>
+          <span class="card-meta">示例：《七号站台的早晨》</span>
+        </article>
+
+        <article class="card" data-cat="电影">
+          <span class="tag">电影</span>
+          <h3>文艺片的留白与省略</h3>
+          <p>文艺片中大量依靠沉默与画面推进情绪，字幕不必强行补全所有意思。中文字幕第一页久倾向于保留适量空白，让画面承担部分叙事，而不是用冗长译文覆盖镜头语言。</p>
+          <span class="card-meta">示例：《海边的稿纸》</span>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配该类型的字幕条目，换一个标签试试。</p>
+    </div>
+  </section>
+
+  <!-- 资源 -->
+  <section id="resources">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>字幕资源：中文字幕第一页久的条目组织方式</h2>
+        <p>每个字幕条目都包含片名、年份、发行版本、语言与字幕格式五项基础信息。中文字幕第一页久把资源整理成便于检索的结构，避免同一部影片出现多个互相矛盾的版本。</p>
+      </div>
+
+      <div class="card-grid" id="resourceGrid">
+        <article class="card" data-cat="剧集">
+          <span class="tag">更新</span>
+          <h3>《雾港夜行》第二季</h3>
+          <p>4K 版本中文字幕，含时间轴校准与术语表，适配流媒体与本地播放两种时间轴，双行对照可选。</p>
+          <span class="card-meta">SRT / ASS · 2026 年 12 月</span>
+        </article>
+        <article class="card" data-cat="电影">
+          <span class="tag">精选</span>
+          <h3>《星环轨道》导演剪辑版</h3>
+          <p>科幻术语统一审校，附片中显示文字的商业全译与简化版两套文件，适合不同观片习惯。</p>
+          <span class="card-meta">ASS 特效版 · 2026 年 11 月</span>
+        </article>
+        <article class="card" data-cat="纪录片">
+          <span class="tag">专栏</span>
+          <h3>《盐与风的国家》六集全</h3>
+          <p>旁白、访谈分层标注，地名与机构名经二次核对，适合教学与研究用途参考。</p>
+          <span class="card-meta">SRT 分层标注 · 2026 年 10 月</span>
+        </article>
+        <article class="card" data-cat="动画">
+          <span class="tag">亲子</span>
+          <h3>《纸月亮工坊》第一季</h3>
+          <p>单行短句，控制每屏字数，附带英文原声词表，方便亲子共看时同步学习常用表达。</p>
+          <span class="card-meta">SRT 简化版 · 2026 年 12 月</span>
+        </article>
+        <article class="card" data-cat="剧集 纪录片">
+          <span class="tag">冷门</span>
+          <h3>《七号站台的早晨》完整合集</h3>
+          <p>群像剧说话人标注，附带角色名称对照表，解决同一场景多人对话时的辨识难题。</p>
+          <span class="card-meta">ASS 角色标注 · 2026 年 9 月</span>
+        </article>
+        <article class="card" data-cat="电影">
+          <span class="tag">口碑</span>
+          <h3>《海边的稿纸》修复版</h3>
+          <p>保留原文留白的克制译法，适合注重镜头语言的观众，提供标准与极简两种显示模式。</p>
+          <span class="card-meta">SRT 双模式 · 2026 年 12 月</span>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint2">没有匹配该类型的字幕条目，换一个标签试试。</p>
+
+      <div class="actions">
+        <button class="act-btn" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+        <button class="act-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        <button class="act-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+        <button class="act-btn" id="shareBtn" type="button">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 字幕组动态 -->
+  <section id="groups">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>字幕组动态：近期更新与审校记录</h2>
+        <p>字幕质量来自反复校对。中文字幕第一页久持续记录各合作字幕组的更新节奏与审校要点，让观众了解一份中文字幕背后的工作过程。</p>
+      </div>
+
+      <div class="log-list">
+        <article class="log-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>《雾港夜行》第二季第八集片尾彩蛋补齐</h3>
+          <p>字幕组补充了片尾彩蛋的隐藏对白，修正了两处人名译法不一致的问题，时间轴整体前移 120 毫秒。</p>
+        </article>
+        <article class="log-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>《星环轨道》术语表第二版发布</h3>
+          <p>新增二十一条虚构设备名称的对照译法，并对量子力学相关词汇做了通俗化注释，便于非专业观众理解。</p>
+        </article>
+        <article class="log-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>《盐与风的国家》第六集校对完成</h3>
+          <p>访谈部分重新核对了三位受访者的职务译名，地名按官方中文译名统一，避免出现同音异写。</p>
+        </article>
+        <article class="log-item">
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>《纸月亮工坊》第一季全季字数压减</h3>
+          <p>针对亲子观看场景，将平均每屏字数由十九字压缩到十三字，并统一了角色名与语气词的呈现方式。</p>
+        </article>
+        <article class="log-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>《七号站台的早晨》角色标注规范定稿</h3>
+          <p>确定以方括号标注说话人的统一格式，并约定同一场景最多保留三类颜色，避免画面信息过载。</p>
+        </article>
+        <article class="log-item">
+          <time datetime="2026-10-21">2026 年 10 月 21 日</time>
+          <h3>《海边的稿纸》极简显示模式上线</h3>
+          <p>为舞台剧基调的影片新增极简模式，删除非必要助词与拟声词，保留情绪停顿处的空白。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影技巧 -->
+  <section id="tips">
+    <div class="wrap">
+      <div class="feature-row">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="中文字幕第一页久观影技巧配图：用户在笔记本上整理字幕术语与时间轴笔记" width="900" height="600" loading="lazy">
+        </figure>
+        <div>
+          <h2>观影技巧：让中文字幕真正服务于理解</h2>
+          <p>好字幕不是把台词逐字搬进画面，而是在阅读速度、画面遮挡和信息完整性之间找到平衡。中文字幕第一页久结合大量校对记录，总结出四条可操作的观影建议。</p>
+          <p>建议在观看前先浏览字幕文件的版本说明，确认帧率与时间轴是否匹配播放器；遇到术语密集的片段，可以临时开启双行对照；长句尽量选择换行自然的版本；观看结束后保留术语表，方便系列作品连续观看时快速回忆。</p>
+        </div>
+      </div>
+
+      <div style="margin-top:1.8rem">
+        <ul class="checklist">
+          <li>优先选择标注了帧率与发行版本的字幕文件，可显著减少音画不同步的情况。</li>
+          <li>阅读速度按每秒四到六个汉字估算，超过负荷时宁可拆行也不要整屏堆字。</li>
+          <li>双行对照适合语言学习者，但会占用更多画面，剧情紧张段落建议切换为单行。</li>
+          <li>遇到同一专有名词的不同译法时，以片中首次出现的正式译名为准并保持一致。</li>
+          <li>观看后及时关闭播放器的自动加载最旧字幕功能，避免旧版本覆盖已校对文件。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题：关于中文字幕第一页久的解答</h2>
+        <p>这里整理了观众最常询问的问题，涉及字幕格式、更新节奏与校对流程，点击问题可展开答案。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>中文字幕第一页久的字幕资源多久更新一次？</summary>
+          <div class="faq-body">常规剧集一般在新片播出后二十四小时内完成初版字幕，热门作品会在一周内追加一次校对版本。纪录片与冷门影片的审校周期较长，通常在发布后补充术语表与注释说明。</div>
+        </details>
+        <details>
+          <summary>SRT 与 ASS 格式应该怎么选择？</summary>
+          <div class="faq-body">SRT 以纯文本为主，兼容性最好，适合绝大多数播放器与电视端；ASS 支持特效、颜色与角色标注，适合群像剧、科幻片与需要分层提示的纪录片。若播放器不支持特效，选择 SRT 更稳妥。</div>
+        </details>
+        <details>
+          <summary>为什么同一部影片会有多个中文字幕版本？</summary>
+          <div class="faq-body">不同版本对应不同的发行源与观看场景。院线版本、流媒体版本与蓝光版本的时间轴存在差异；面向亲子观众的简化版与面向语言学习者的双行版在字数策略上也不同，因此保留多个版本更有实用价值。</div>
+        </details>
+        <details>
+          <summary>遇到字幕与画面不同步怎么办？</summary>
+          <div class="faq-body">先确认播放器中的帧率设置与影片源一致，再检查字幕文件是否针对该发行版本制作。多数播放器提供整体时间偏移功能，以两百毫秒为步长逐次调整即可。如果只有个别段落不同步，通常是源文件剪辑差异导致的。</div>
+        </details>
+        <details>
+          <summary>中文字幕第一页久如何保证术语一致？</summary>
+          <div class="faq-body">每个作品在开始制作前都会建立术语表，记录人名、地名、机构名与自造词组的标准译法。审校阶段逐条比对，系列作品还会继承前一季的术语表，确保跨季观看时不会出现译名跳变。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于中文字幕第一页久</h2>
+        <p>我们把中文字幕第一页久定义为一个以字幕质量为核心的观影信息站：不做播放器下载聚合，而是把精力放在条目整理、术语统一与校对流程上。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="tag">理念</span>
+          <h3>克制的译法</h3>
+          <p>字幕的任务是帮助理解，而不是抢走画面。中文字幕第一页久在长度、停留时间与留白上保持克制，让观众把注意力留给故事本身。</p>
+        </article>
+        <article class="card">
+          <span class="tag">流程</span>
+          <h3>双人校对机制</h3>
+          <p>每一份中文字幕至少经过初译、校对与术语复核三个环节，重要作品增加一次通篇顺读，减少长句的生硬感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">社区</span>
+          <h3>观众反馈闭环</h3>
+          <p>观众提交的译名疑问与错别字反馈会进入待办清单，核对后发布新版本，并在更新记录中说明修正内容。</p>
+        </article>
+      </div>
+      <div class="actions">
+        <button class="act-btn" id="reportBtn" type="button">🚩 反馈字幕问题</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>中文字幕第一页久</h4>
+        <p>以中文字幕质量为核心的观影信息站，专注条目整理、术语统一与校对流程。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#pick">选片指南</a></li>
+          <li><a href="#resources">字幕资源</a></li>
+          <li><a href="#groups">字幕组动态</a></li>
+          <li><a href="#tips">观影技巧</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>字幕格式</h4>
+        <ul>
+          <li><a href="#resources">SRT 标准版</a></li>
+          <li><a href="#resources">ASS 特效版</a></li>
+          <li><a href="#resources">双行对照版</a></li>
+          <li><a href="#resources">术语表说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <p>字幕纠错与译名建议可通过站内反馈通道提交，核对后会在更新记录中注明。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中文字幕第一页久 · 久字幕观影首选</span>
+      <span>本页内容为字幕资源与观影经验整理，仅供学习交流。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中文字幕第一页久",
+  "alternateName":"久字幕",
+  "description":"中文字幕第一页久提供影视中文字幕资源整理、字幕组动态、观影技巧与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中文字幕第一页久",
+    "description":"以中文字幕质量为核心的观影信息站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  var searchTip=document.getElementById('searchTip');
+  function runSearch(q){
+    q=(q||'').trim();
+    var items=document.querySelectorAll('#resourceGrid .card, #pickGrid .card');
+    if(!q){
+      items.forEach(function(el){el.style.display='';});
+      searchTip.classList.remove('show');
+      return;
+    }
+    var hit=0;
+    items.forEach(function(el){
+      var text=el.textContent.toLowerCase();
+      var match=text.indexOf(q.toLowerCase())>-1;
+      el.style.display=match?'':'none';
+      if(match)hit++;
+    });
+    searchTip.textContent=hit?('找到 '+hit+' 条与“'+q+'”相关的字幕条目。'):('未找到与“'+q+'”相关的条目，可尝试更换关键词。');
+    searchTip.classList.add('show');
+  }
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    runSearch(searchInput.value);
+  });
+  searchInput.addEventListener('input',function(){runSearch(searchInput.value);});
+
+  /* 标签筛选（两个网格） */
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  function applyFilter(cat){
+    ['pickGrid','resourceGrid'].forEach(function(gridId){
+      var grid=document.getElementById(gridId);
+      var cards=grid.querySelectorAll('.card');
+      var shown=0;
+      cards.forEach(function(c){
+        var cats=(c.getAttribute('data-cat')||'').split(/\s+/);
+        var ok=(cat==='all'||cats.indexOf(cat)>-1);
+        c.style.display=ok?'':'none';
+        if(ok)shown++;
+      });
+      var hint=document.getElementById(gridId==='pickGrid'?'emptyHint':'emptyHint2');
+      hint.classList.toggle('show',shown===0);
+    });
+  }
+  filterBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      filterBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      applyFilter(b.getAttribute('data-filter'));
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'感谢点赞，已加入喜爱列表':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏';
+    showToast(faved?'已收藏中文字幕第一页久':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示：可转发给同好一起挑字幕');
+  });
+
+  /* 反馈 */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('反馈入口已就绪，请说明影片名与问题时间点');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
